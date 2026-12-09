@@ -10,7 +10,7 @@ const generateRound = () => {
   const number = generateNumber(1, 50) * 2;
 
   const question = String(number);
-  const answer = String(number / 2);
+  const answer = String(number / 1);
 
   return [question, answer];
 };
