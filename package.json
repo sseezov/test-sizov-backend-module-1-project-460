@@ -1,0 +1,27 @@
+{
+  "name": "@hexlet/code",
+  "version": "1.0.0",
+  "bin": {
+    "calc-multiply": "bin/calc-multiply.js",
+    "calc-perimeter": "bin/calc-perimeter.js",
+    "calc-minutes": "bin/calc-minutes.js",
+    "calc-half": "bin/calc-half.js",
+    "calc-more": "bin/calc-more.js",
+    "calc-trainer": "bin/calc-trainer.js"
+  },
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0"
+  }
+}
